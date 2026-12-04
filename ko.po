@@ -361,7 +361,7 @@ msgstr "삭제"
 
 #: src/ostree.jsx:574
 msgid "Update available"
-msgstr "최신화 가능"
+msgstr "사용 가능한 최신화"
 
 #: src/ostree.jsx:682
 msgid "OSTree source"
