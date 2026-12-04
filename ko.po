@@ -8,8 +8,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-03 01:06+0000\n"
 "PO-Revision-Date: 2026-12-05 03:18+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"Last-Translator: 김인수 <simmon@nplob.com>\n"
 "Language-Team: Korean <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-ostree/ko/>\n"
 "Language: ko\n"
@@ -313,7 +312,7 @@ msgstr "닫기"
 
 #: src/ostree.jsx:410
 msgid "Failed"
-msgstr "실패"
+msgstr "실패함"
 
 #: src/ostree.jsx:411
 msgid "view more..."
@@ -361,7 +360,7 @@ msgstr "삭제"
 
 #: src/ostree.jsx:574
 msgid "Update available"
-msgstr "사용 가능한 최신화"
+msgstr "최신화 가능"
 
 #: src/ostree.jsx:682
 msgid "OSTree source"
