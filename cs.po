@@ -9,8 +9,9 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 12:09+0000\n"
-"PO-Revision-Date: 2024-11-11 23:15+0000\n"
-"Last-Translator: Pavel Borecki <pavel.borecki@gmail.com>\n"
+"PO-Revision-Date: 2026-12-10 21:05+0000\n"
+"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
+"memory@weblate.org>\n"
 "Language-Team: Czech <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-ostree/cs/>\n"
 "Language: cs\n"
@@ -18,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 5.8.2\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src/index.html:22 src/manifest.json:0
 msgid "Software updates"
@@ -384,7 +385,7 @@ msgstr "Smazat"
 # auto translated by TM merge from project: anaconda, version: f25, DocId: main
 #: src/ostree.jsx:574
 msgid "Update available"
-msgstr "Aktualizace k dispozici"
+msgstr "Jsou k dispozici aktualizace"
 
 # auto translated by TM merge from project: dnf, version: master, DocId: dnf
 #: src/ostree.jsx:682
