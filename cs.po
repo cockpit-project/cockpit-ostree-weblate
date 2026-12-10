@@ -10,8 +10,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 12:09+0000\n"
 "PO-Revision-Date: 2026-12-10 21:05+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"Last-Translator: Pavel Borecki <pavel.borecki@gmail.com>\n"
 "Language-Team: Czech <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-ostree/cs/>\n"
 "Language: cs\n"
@@ -385,7 +384,7 @@ msgstr "Smazat"
 # auto translated by TM merge from project: anaconda, version: f25, DocId: main
 #: src/ostree.jsx:574
 msgid "Update available"
-msgstr "Jsou k dispozici aktualizace"
+msgstr "Je k dispozici aktualizace"
 
 # auto translated by TM merge from project: dnf, version: master, DocId: dnf
 #: src/ostree.jsx:682
