@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE_VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 12:09+0000\n"
+"POT-Creation-Date: 2026-12-10 17:18+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: Tamil <https://translate.fedoraproject.org/projects/cockpit/"
@@ -22,14 +22,6 @@ msgstr ""
 
 #: src/index.html:22 src/manifest.json:0
 msgid "Software updates"
-msgstr ""
-
-#: src/client.js:411
-msgid "$0 key ID"
-msgstr ""
-
-#: src/client.js:504 src/client.js:568
-msgid "OS $0 not found"
 msgstr ""
 
 #: src/repositoryModals.jsx:98 src/ostree.jsx:671
@@ -119,6 +111,18 @@ msgstr ""
 msgid "Rebase"
 msgstr ""
 
+#: src/remotes.js:86
+msgid "No configuration data found"
+msgstr ""
+
+#: src/client.js:411
+msgid "$0 key ID"
+msgstr ""
+
+#: src/client.js:504 src/client.js:568
+msgid "OS $0 not found"
+msgstr ""
+
 #: src/deploymentModals.jsx:67
 msgid "Clear cache and deployments"
 msgstr ""
@@ -171,10 +175,6 @@ msgstr ""
 
 #: src/deploymentModals.jsx:193
 msgid "Reset to original state"
-msgstr ""
-
-#: src/remotes.js:86
-msgid "No configuration data found"
 msgstr ""
 
 #: src/ostree.jsx:97 src/ostree.jsx:580

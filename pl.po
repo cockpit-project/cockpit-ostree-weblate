@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 12:09+0000\n"
+"POT-Creation-Date: 2026-12-10 17:18+0000\n"
 "PO-Revision-Date: 2025-12-22 17:24+0000\n"
 "Last-Translator: Piotr Drąg <piotrdrag@gmail.com>\n"
 "Language-Team: Polish <https://translate.fedoraproject.org/projects/cockpit/"
@@ -27,14 +27,6 @@ msgstr ""
 #: src/index.html:22 src/manifest.json:0
 msgid "Software updates"
 msgstr "Aktualizacje oprogramowania"
-
-#: src/client.js:411
-msgid "$0 key ID"
-msgstr "Identyfikator klucza $0"
-
-#: src/client.js:504 src/client.js:568
-msgid "OS $0 not found"
-msgstr "Nie odnaleziono systemu operacyjnego $0"
 
 #: src/repositoryModals.jsx:98 src/ostree.jsx:671
 #, fuzzy
@@ -129,6 +121,18 @@ msgstr "Gałąź"
 msgid "Rebase"
 msgstr "Przenieś"
 
+#: src/remotes.js:86
+msgid "No configuration data found"
+msgstr "Nie odnaleziono danych konfiguracji"
+
+#: src/client.js:411
+msgid "$0 key ID"
+msgstr "Identyfikator klucza $0"
+
+#: src/client.js:504 src/client.js:568
+msgid "OS $0 not found"
+msgstr "Nie odnaleziono systemu operacyjnego $0"
+
 #: src/deploymentModals.jsx:67
 #, fuzzy
 #| msgid "Failed to upgrade deployment"
@@ -197,10 +201,6 @@ msgstr ""
 #: src/deploymentModals.jsx:193
 msgid "Reset to original state"
 msgstr "Resetuj do stanu oryginalnego"
-
-#: src/remotes.js:86
-msgid "No configuration data found"
-msgstr "Nie odnaleziono danych konfiguracji"
 
 #: src/ostree.jsx:97 src/ostree.jsx:580
 msgid "System is up to date"
