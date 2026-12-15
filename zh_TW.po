@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE_VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-14 18:00+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
+"PO-Revision-Date: 2026-12-15 17:01+0000\n"
+"Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
 "projects/cockpit/cockpit-ostree/zh_TW/>\n"
 "Language: zh_TW\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Cockpit manifest2po\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: src/index.html:22 src/manifest.json:0
 msgid "Software updates"
@@ -49,7 +49,7 @@ msgstr ""
 #: src/repositoryModals.jsx:310 src/repositoryModals.jsx:447
 #: src/deploymentModals.jsx:112 src/deploymentModals.jsx:196 src/ostree.jsx:380
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
 #: src/repositoryModals.jsx:159
 msgid "Add new repository"
@@ -57,7 +57,7 @@ msgstr ""
 
 #: src/repositoryModals.jsx:163
 msgid "Name"
-msgstr ""
+msgstr "名稱"
 
 #: src/repositoryModals.jsx:174
 msgid "Please provide a valid name"
@@ -228,7 +228,7 @@ msgstr ""
 
 #: src/ostree.jsx:206 src/ostree.jsx:295
 msgid "Version"
-msgstr ""
+msgstr "版本"
 
 #: src/ostree.jsx:210
 msgid "Released"
@@ -280,7 +280,7 @@ msgstr ""
 
 #: src/ostree.jsx:299 src/ostree.jsx:605
 msgid "Status"
-msgstr ""
+msgstr "狀態"
 
 #: src/ostree.jsx:303
 msgid "Time"
@@ -308,11 +308,11 @@ msgstr ""
 
 #: src/ostree.jsx:407
 msgid "Close"
-msgstr ""
+msgstr "關閉"
 
 #: src/ostree.jsx:410
 msgid "Failed"
-msgstr ""
+msgstr "己失敗"
 
 #: src/ostree.jsx:411
 msgid "view more..."
@@ -328,7 +328,7 @@ msgstr ""
 
 #: src/ostree.jsx:444
 msgid "Update"
-msgstr ""
+msgstr "更新"
 
 #: src/ostree.jsx:445
 msgid "Roll back"
@@ -356,11 +356,11 @@ msgstr ""
 
 #: src/ostree.jsx:558
 msgid "Delete"
-msgstr ""
+msgstr "刪除"
 
 #: src/ostree.jsx:574
 msgid "Update available"
-msgstr ""
+msgstr "有更新可用"
 
 #: src/ostree.jsx:682
 msgid "OSTree source"
