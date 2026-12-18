@@ -13,8 +13,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 08:55+0000\n"
 "PO-Revision-Date: 2026-12-18 08:32+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
 "Language-Team: German <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-ostree/de/>\n"
 "Language: de\n"
@@ -336,7 +335,7 @@ msgstr "System wird auf $0 umbasiert, $1 aktualisiert."
 
 #: src/ostree.jsx:444
 msgid "Update"
-msgstr "Aktualisierung"
+msgstr "Aktualisieren"
 
 #: src/ostree.jsx:445
 msgid "Roll back"
@@ -368,7 +367,7 @@ msgstr "Löschen"
 
 #: src/ostree.jsx:574
 msgid "Update available"
-msgstr "Updates verfügbar"
+msgstr "Aktualisierung verfügbar"
 
 #: src/ostree.jsx:682
 msgid "OSTree source"
